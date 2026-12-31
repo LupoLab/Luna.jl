@@ -311,7 +311,8 @@ In this case, all keyword arguments except for `λ0` are ignored.
 
 # Nonlinear interaction options
 - `kerr`: Whether to include the Kerr effect. Defaults to `true`.
-- `raman`: Whether to include the Raman effect. Defaults to `false`.
+- `raman`: Whether to include the Raman effect. Defaults to `nothing`, which enables the
+    Raman effect for the molecular gases N₂, H₂, D₂, N₂O, CH₄ and SF₆ and leaves it off otherwise.
 - `plasma`: Can be one of
     - `:ADK` -- include plasma using the ADK ionisation rate.
     - `:PPT` -- include plasma using the PPT ionisation rate.
